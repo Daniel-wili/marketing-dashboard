@@ -21,7 +21,7 @@ export function DashboardHeader() {
         <ThemeToggle />
         <Button variant="ghost" size="icon" asChild className="size-8">
           <Link
-            href="https://github.com/ln-dev7/square-ui/tree/master/templates/marketing-dashboard"
+            href="https://github.com/Daniel-wili/marketing-dashboard"
             target="_blank"
             rel="noopener noreferrer"
           >
